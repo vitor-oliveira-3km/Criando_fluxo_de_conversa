@@ -1,1 +1,7 @@
 # Criando_fluxo_de_conversa
+Basicamente acessemos o Copilot Studio e criamos um novo copiloto. Durante a criação, fornecemos um prompt de instrução inicial para definir o comportamento geral do assistente. damos um nome e uma identidade ao copiloto, o que ajuda a personalizar a experiência desde o início. Os tópicos representam a lógica de conversação do seu copiloto. Criamos novos tópicos para cada assunto que deseja que o copiloto trate. Em cada tópico, defina as frases de gatilho que iniciarão a conversa sobre aquele tema. Por exemplo, em um tópico sobre "ajuda técnica", as frases de gatilho podem ser "preciso de ajuda", "meu computador não liga" ou "tenho um problema". No tópico, se usa o editor de tela para criar o fluxo de conversa. 
+
+Você pode adicionar nós para fazer perguntas, mostrar mensagens, chamar ações e mais. Fazer perguntas: Use nós de pergunta para coletar informações do usuário. Salvamos as respostas em variáveis para usar mais tarde no fluxo de conversa. Usando as variáveis: As variáveis permitem que o copiloto armazene temporariamente as informações fornecidas pelo usuário, tornando a conversa mais dinâmica e personalizada.
+Chamar ações: Conecte o copiloto a outros serviços e aplicativos, como o Power Automate, para executar ações externas, como buscar informações em uma API ou banco de dados.
+
+Para perguntas que não se encaixam em nenhum tópico específico, você pode configurar respostas generativas. Isso permite que o copiloto use fontes de conhecimento, como sites, documentos e arquivos, para fornecer uma resposta.
